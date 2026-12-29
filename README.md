@@ -7,6 +7,8 @@
 
 <p align="center"><a href="https://payday-za.netlify.app"><b>Open Payday</b></a></p>
 
+<p align="center"><a href="https://payday-za.netlify.app"><img src="docs/screenshot.png" alt="The Payday landing page: the headline &quot;Know what you can spend today, every day until payday&quot; next to a navy till slip showing R416 safe to spend today and a list of debit orders" width="900"></a></p>
+
 ## Why it's different
 
 Most budgeting apps think in calendar months. Most people paid monthly don't: a salary on the 25th has to last until the 24th. Payday is built around that.
