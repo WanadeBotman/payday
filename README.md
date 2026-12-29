@@ -5,6 +5,8 @@
   It tells you what's safe to spend today, every day until you're paid again.
 </p>
 
+<p align="center"><a href="https://payday-za.netlify.app"><b>Open Payday</b></a></p>
+
 ## Why it's different
 
 Most budgeting apps think in calendar months. Most people paid monthly don't: a salary on the 25th has to last until the 24th. Payday is built around that.
