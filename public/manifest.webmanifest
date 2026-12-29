@@ -1,0 +1,16 @@
+{
+  "name": "Payday",
+  "short_name": "Payday",
+  "description": "Know what you can spend today, every day until payday.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f0f1f3",
+  "theme_color": "#f0f1f3",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [{ "name": "Add an entry", "url": "/?add=1" }]
+}
